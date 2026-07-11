@@ -28,5 +28,6 @@ public class A_RockPaperScissors {
         System.out.println("M");
         else
         System.out.println("?");
+        sc.close();
     }
 }

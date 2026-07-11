@@ -18,5 +18,6 @@ public class A_BeautifulAverage{
         for (int i = 0; i < r.length; i++) {
             System.out.println(r[i]);
         }
+        sc.close();
     }
 }
